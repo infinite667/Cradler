@@ -1,0 +1,2 @@
+# elevated cmd.exe -> paste contents of cradle.txt
+# then reboot the VM; within ~30s a second session should appear in Armitage's Sessions pane

