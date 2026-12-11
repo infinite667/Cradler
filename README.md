@@ -270,13 +270,7 @@ Unauthorized deployment, access or modification of third-party systems is prohib
 
 ### Murat Mehmeti
 
-**Cybersecurity Research | Penetration Testing | IT Security**
-
-</div>
-
----
-
-<div align="center">
+**Cybersecurity Research | Penetration Testing | IT & Security**
 
 [![GitHub](https://img.shields.io/badge/GITHUB-INFINITE667-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=555555)](https://github.com/infinite667)
 
