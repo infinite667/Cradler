@@ -1,43 +1,56 @@
-# 💀 Cradler V3 — Windows Security Research
+# Cradler V3 — Windows Security Research
 
 <div align="center">
 
-[![Bash](https://img.shields.io/badge/Bash-Script-black.svg?logo=gnubash)](https://www.gnu.org/software/bash/)
-![Platform](https://img.shields.io/badge/Target-Windows-0078D6.svg)
-![Environment](https://img.shields.io/badge/Environment-Kali%20Linux-557C94.svg)
-![Framework](https://img.shields.io/badge/Framework-Metasploit-red.svg)
-![Technique](https://img.shields.io/badge/Technique-LOLBins-purple.svg)
-![Version](https://img.shields.io/badge/Version-V3-purple.svg)
-![Status](https://img.shields.io/badge/Status-Experimental-orange.svg)
-[![Author](https://img.shields.io/badge/Author-infinite667-black.svg?logo=github)](https://github.com/infinite667)
+![Language: Shell](https://img.shields.io/badge/Language-Shell-4EAA25?style=flat-square) ![Target: Windows](https://img.shields.io/badge/Target-Windows-0078D6?style=flat-square) ![Project: Security Research](https://img.shields.io/badge/Project-Security%20Research-5B6CFF?style=flat-square)
 
-*A Windows execution and persistence research project investigating obfuscated commands, native system utilities and endpoint security monitoring.*
+*A Windows security-research project examining command obfuscation, delivery, and persistence techniques.*
 
-**Developed by Murat Mehmeti — infinite667**
+**Developed by [Murat Mehmeti — infinite667](https://github.com/infinite667)**
 
 </div>
 
 ---
 
-## 📖 Table of Contents
+## Table of Contents
 
-- [Overview](#-overview)
-- [Technical Details](#-technical-details)
-- [Features](#-features)
-- [Requirements](#-requirements)
-- [How It Works](#-how-it-works)
-- [Testing on Kali Linux](#-testing-on-kali-linux)
-- [Testing on Windows](#-testing-on-windows)
-- [Expected Results](#-expected-results)
-- [Known Issues](#-known-issues)
-- [Security Impact](#-security-impact)
-- [Cleanup](#-cleanup)
-- [Researcher](#-researcher)
-- [Disclaimer](#-disclaimer)
+- [Overview](#overview)
+- [Technical Details](#technical-details)
+- [Features](#features)
+- [Requirements](#requirements)
+  - [Kali Linux](#kali-linux)
+  - [Windows](#windows)
+- [How It Works](#how-it-works)
+- [Testing on Kali Linux](#testing-on-kali-linux)
+  - [Step 1 — Prepare the scripts](#step-1-prepare-the-scripts)
+  - [Step 2 — Payload preparation](#step-2-payload-preparation)
+  - [Step 3 — HTTP server](#step-3-http-server)
+  - [Step 4 — Metasploit and Armitage](#step-4-metasploit-and-armitage)
+  - [Step 5 — Cradle generation](#step-5-cradle-generation)
+- [Testing on Windows](#testing-on-windows)
+  - [Step 1 — Elevated Command Prompt](#step-1-elevated-command-prompt)
+  - [Step 2 — Generated command](#step-2-generated-command)
+  - [Step 3 — Restart observation](#step-3-restart-observation)
+- [Expected Results](#expected-results)
+- [Known Issues](#known-issues)
+  - [Filename Mismatch](#filename-mismatch)
+  - [Missing Files](#missing-files)
+  - [Marker Validation](#marker-validation)
+  - [Recovery Limitations](#recovery-limitations)
+- [Security Impact](#security-impact)
+  - [MITRE ATT&CK Mapping](#mitre-attck-mapping)
+- [Cleanup](#cleanup)
+- [Researcher](#researcher)
+  - [Murat Mehmeti](#murat-mehmeti)
+- [Disclaimer](#disclaimer)
+- [Maintainer](#maintainer)
 
 ---
 
-## 🚀 Overview
+</div>
+
+
+## Overview
 
 **Cradler V3** is a Bash-based cybersecurity research project designed to investigate the abuse of legitimate Windows functionality for command execution, payload delivery, persistence and forensic artifact manipulation.
 
@@ -47,7 +60,7 @@ It is intended for controlled laboratory research and analysis of Windows detect
 
 ---
 
-## 🔍 Technical Details
+## Technical Details
 
 | Property | Description |
 |---|---|
@@ -66,7 +79,7 @@ It is intended for controlled laboratory research and analysis of Windows detect
 
 ---
 
-## ✨ Features
+## Features
 
 - Character-index command obfuscation.
 - Living-off-the-land execution research.
@@ -79,7 +92,7 @@ It is intended for controlled laboratory research and analysis of Windows detect
 
 ---
 
-## 📋 Requirements
+## Requirements
 
 ### Kali Linux
 
@@ -98,7 +111,7 @@ It is intended for controlled laboratory research and analysis of Windows detect
 
 ---
 
-## ⚙️ How It Works
+## How It Works
 
 The supplied implementation is organized around five stages:
 
@@ -112,7 +125,7 @@ The generated command also contains privileged scheduled-task configuration and 
 
 ---
 
-## 🐉 Testing on Kali Linux
+## Testing on Kali Linux
 
 The following stages follow the order documented in `Stuff On Kali.txt`.
 
@@ -164,7 +177,7 @@ The generated command is designed to retrieve and execute a program while modify
 
 ---
 
-## 🪟 Testing on Windows
+## Testing on Windows
 
 The following describes the sequence recorded in `Stuff On Windows.txt`.
 
@@ -186,7 +199,7 @@ This is the expected behavior claimed by the source notes, not an independently 
 
 ---
 
-## 📊 Expected Results
+## Expected Results
 
 | Stage | Source-Documented Outcome |
 |---|---|
@@ -203,7 +216,7 @@ These outcomes reflect the intended workflow. They have not all been independent
 
 ---
 
-## 🚧 Known Issues
+## Known Issues
 
 ### Filename Mismatch
 
@@ -225,7 +238,7 @@ The supplied cleanup script restores a predefined Prefetch value rather than the
 
 ---
 
-## 💥 Security Impact
+## Security Impact
 
 The behaviors researched by Cradler include:
 
@@ -249,7 +262,7 @@ The behaviors researched by Cradler include:
 
 ---
 
-## ♻️ Cleanup
+## Cleanup
 
 The archive includes `uncradle.sh`, which is intended to stop associated processes, remove the scheduled task, delete the research executable and restore a predefined Prefetch setting.
 
@@ -259,7 +272,7 @@ For reliable laboratory recovery, restore the Windows VM from a trusted snapshot
 
 ---
 
-## 👨‍💻 Researcher
+## Researcher
 
 <div align="center">
 
@@ -273,7 +286,7 @@ For reliable laboratory recovery, restore the Windows VM from a trusted snapshot
 
 ---
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 Cradler V3 is intended for educational purposes, authorized cybersecurity research and controlled laboratory environments.
 
@@ -285,7 +298,6 @@ Unauthorized deployment, access or modification of third-party systems is prohib
 
 <div align="center">
 
-# 💀 CRADLER V3
 
 **Execution. Persistence. Detection.**
 
@@ -296,3 +308,7 @@ Unauthorized deployment, access or modification of third-party systems is prohib
 [![GitHub](https://img.shields.io/badge/Follow-infinite667-black?style=for-the-badge&logo=github)](https://github.com/infinite667)
 
 </div>
+
+## Maintainer
+
+Murat Mehmeti — [infinite667](https://github.com/infinite667).
