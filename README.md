@@ -18,37 +18,21 @@
 - [Technical Details](#technical-details)
 - [Features](#features)
 - [Requirements](#requirements)
-  - [Kali Linux](#kali-linux)
-  - [Windows](#windows)
 - [How It Works](#how-it-works)
 - [Testing on Kali Linux](#testing-on-kali-linux)
-  - [Step 1 — Prepare the scripts](#step-1-prepare-the-scripts)
-  - [Step 2 — Payload preparation](#step-2-payload-preparation)
-  - [Step 3 — HTTP server](#step-3-http-server)
-  - [Step 4 — Metasploit and Armitage](#step-4-metasploit-and-armitage)
-  - [Step 5 — Cradle generation](#step-5-cradle-generation)
 - [Testing on Windows](#testing-on-windows)
-  - [Step 1 — Elevated Command Prompt](#step-1-elevated-command-prompt)
-  - [Step 2 — Generated command](#step-2-generated-command)
-  - [Step 3 — Restart observation](#step-3-restart-observation)
 - [Expected Results](#expected-results)
 - [Known Issues](#known-issues)
-  - [Filename Mismatch](#filename-mismatch)
-  - [Missing Files](#missing-files)
-  - [Marker Validation](#marker-validation)
-  - [Recovery Limitations](#recovery-limitations)
 - [Security Impact](#security-impact)
-  - [MITRE ATT&CK Mapping](#mitre-attck-mapping)
 - [Cleanup](#cleanup)
-- [Researcher](#researcher)
-  - [Murat Mehmeti](#murat-mehmeti)
 - [Disclaimer](#disclaimer)
-- [Maintainer](#maintainer)
+- [Researcher](#researcher)
+
+---
 
 ---
 
 </div>
-
 
 ## Overview
 
@@ -272,20 +256,6 @@ For reliable laboratory recovery, restore the Windows VM from a trusted snapshot
 
 ---
 
-## Researcher
-
-<div align="center">
-
-### Murat Mehmeti
-
-**Cybersecurity Research | Penetration Testing | IT Security**
-
-[![GitHub](https://img.shields.io/badge/GitHub-infinite667-181717?style=for-the-badge&logo=github)](https://github.com/infinite667)
-
-</div>
-
----
-
 ## Disclaimer
 
 Cradler V3 is intended for educational purposes, authorized cybersecurity research and controlled laboratory environments.
@@ -294,21 +264,20 @@ The supplied implementation contains remote-access, persistence and forensic-mod
 
 Unauthorized deployment, access or modification of third-party systems is prohibited.
 
----
+## Researcher
 
 <div align="center">
 
+### Murat Mehmeti
 
-**Execution. Persistence. Detection.**
-
-**Murat Mehmeti | infinite667**
-
-*Understand the technique. Strengthen the defense.*
-
-[![GitHub](https://img.shields.io/badge/Follow-infinite667-black?style=for-the-badge&logo=github)](https://github.com/infinite667)
+**Cybersecurity Research | Penetration Testing | IT Security**
 
 </div>
 
-## Maintainer
+---
 
-Murat Mehmeti — [infinite667](https://github.com/infinite667).
+**Execution. Persistence. Detection.**
+
+*Understand the technique. Strengthen the defense.*
+
+[![GitHub](https://img.shields.io/badge/GitHub-infinite667-181717?style=for-the-badge&logo=github)](https://github.com/infinite667)
