@@ -276,8 +276,8 @@ Unauthorized deployment, access or modification of third-party systems is prohib
 
 ---
 
-**Execution. Persistence. Detection.**
+<div align="center">
 
-*Understand the technique. Strengthen the defense.*
+[![GitHub](https://img.shields.io/badge/GITHUB-INFINITE667-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=555555)](https://github.com/infinite667)
 
-[![GitHub](https://img.shields.io/badge/GitHub-infinite667-181717?style=for-the-badge&logo=github)](https://github.com/infinite667)
+</div>
